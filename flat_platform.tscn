@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c3xca62ue31ny"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_e8h5k"]
+size = Vector2(1, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_we06s"]
+size = Vector3(1, 0.5, 10)
+
+[node name="FlatPlatform" type="Node3D" unique_id=13479238]
+
+[node name="Visual" type="Node3D" parent="." unique_id=1186128224]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Visual" unique_id=1643200789]
+mesh = SubResource("QuadMesh_e8h5k")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=140886644]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=928391884 groups=["collision_2d_only"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+shape = SubResource("BoxShape3D_we06s")

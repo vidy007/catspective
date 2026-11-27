@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://csc757nrs4kej"]
+
+[ext_resource type="Script" uid="uid://ctmgvqw6x528n" path="res://main.gd" id="1_272bh"]
+[ext_resource type="PackedScene" uid="uid://uiu6q4me6nxq" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://1kkid3o405wx" path="res://сumera_rig.gd" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://c81dxj56u7kpr" path="res://levels/level_00.tscn" id="2_kek77"]
+[ext_resource type="PackedScene" uid="uid://cm1maclqntllk" path="res://levels/level_01.tscn" id="3_272bh"]
+[ext_resource type="Script" uid="uid://bawiggel10otq" path="res://mode_manager.gd" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dcb8io51q3574" path="res://hud.tscn" id="7_5vw27"]
+
+[sub_resource type="Environment" id="Environment_we06s"]
+background_mode = 1
+background_color = Color(0.67, 0.32383335, 0, 1)
+ambient_light_source = 1
+
+[node name="Main" type="Node" unique_id=1016840529]
+script = ExtResource("1_272bh")
+levels = Array[PackedScene]([ExtResource("2_kek77"), ExtResource("3_272bh")])
+
+[node name="Player" parent="." unique_id=1578491472 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3587389, 0)
+
+[node name="AnimatedSprite3D" parent="Player/Beauty" parent_id_path=PackedInt32Array(1578491472, 197829256) index="1" unique_id=189815339]
+cast_shadow = 0
+
+[node name="Controller3D" parent="Player" index="3" unique_id=1814903537 node_paths=PackedStringArray("parent", "yaw_pivot")]
+parent = NodePath("..")
+yaw_pivot = NodePath("../../СumeraRig/CameraYawn")
+
+[node name="СumeraRig" type="Node3D" parent="." unique_id=1193821063 node_paths=PackedStringArray("follow")]
+script = ExtResource("2_0xm2m")
+follow = NodePath("../Player")
+
+[node name="CameraYawn" type="Node3D" parent="СumeraRig" unique_id=412230809]
+
+[node name="CamepaPitch" type="Node3D" parent="СumeraRig/CameraYawn" unique_id=627050335]
+
+[node name="Camera3D" type="Camera3D" parent="СumeraRig/CameraYawn/CamepaPitch" unique_id=636044154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10.5)
+projection = 1
+size = 7.8
+near = 0.001
+far = 150.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=182958121]
+transform = Transform3D(0.553603, -0.7038788, -0.44506, 0.6553303, 0.0384382, 0.7543638, -0.51387334, -0.70927936, 0.48255262, 0, 2, 0)
+visible = false
+light_energy = 3.5
+shadow_enabled = true
+
+[node name="ModeManager" type="Node" parent="." unique_id=38533399 node_paths=PackedStringArray("player", "camera_rig")]
+script = ExtResource("3_h2yge")
+player = NodePath("../Player")
+camera_rig = NodePath("../СumeraRig")
+
+[node name="HUD" parent="." unique_id=368651797 instance=ExtResource("7_5vw27")]
+
+[node name="Finish" parent="HUD" index="0" unique_id=771593820]
+visible = false
+
+[node name="Level" type="Node3D" parent="." unique_id=326313842]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1774195913]
+environment = SubResource("Environment_we06s")
+
+[connection signal="next_level" from="." to="СumeraRig" method="_on_main_next_level"]
+[connection signal="done" from="СumeraRig" to="." method="_on_сumera_rig_done"]
+[connection signal="pressed" from="HUD/Finish/Gray/CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+
+[editable path="Player"]
+[editable path="HUD"]

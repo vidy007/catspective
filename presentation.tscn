@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dxhxtckued48l"]
+
+[ext_resource type="Script" uid="uid://h0wi8umi6pfg" path="res://presentation.gd" id="1_5buq6"]
+[ext_resource type="PackedScene" uid="uid://csc757nrs4kej" path="res://main.tscn" id="1_rjcjf"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_we06s"]
+viewport_path = NodePath("SubViewport")
+
+[node name="Presentation" type="Node" unique_id=674306949]
+script = ExtResource("1_5buq6")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=851637780]
+canvas_item_default_texture_filter = 0
+gui_snap_controls_to_pixels = false
+size = Vector2i(320, 180)
+
+[node name="Main" parent="SubViewport" unique_id=1016840529 instance=ExtResource("1_rjcjf")]
+
+[node name="Button" parent="SubViewport/Main/HUD/Finish/Gray/CenterContainer/VBoxContainer" parent_id_path=PackedInt32Array(1016840529, 368651797, 409274257) index="2" unique_id=1771849040]
+action_mode = 0
+
+[node name="GameFrame" type="Control" parent="." unique_id=437346323]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GameImage" type="TextureRect" parent="GameFrame" unique_id=1534718209]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("ViewportTexture_we06s")
+metadata/_edit_use_anchors_ = true
+
+[editable path="SubViewport/Main"]
+[editable path="SubViewport/Main/Player"]
+[editable path="SubViewport/Main/HUD"]
