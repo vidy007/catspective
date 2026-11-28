@@ -16,6 +16,9 @@ size = Vector2i(320, 180)
 
 [node name="Main" parent="SubViewport" unique_id=1016840529 instance=ExtResource("1_rjcjf")]
 
+[node name="Camera3D" parent="SubViewport/Main/СumeraRig/CameraYawn/CamepaPitch" parent_id_path=PackedInt32Array(1016840529, 627050335) index="0" unique_id=636044154 node_paths=PackedStringArray("display_node")]
+display_node = NodePath("../../../../../../GameFrame/GameImage")
+
 [node name="Button" parent="SubViewport/Main/HUD/Finish/Gray/CenterContainer/VBoxContainer" parent_id_path=PackedInt32Array(1016840529, 368651797, 409274257) index="2" unique_id=1771849040]
 action_mode = 0
 
@@ -30,9 +33,13 @@ grow_vertical = 2
 [node name="GameImage" type="TextureRect" parent="GameFrame" unique_id=1534718209]
 texture_filter = 1
 layout_mode = 1
-anchors_preset = 15
+anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("ViewportTexture_we06s")

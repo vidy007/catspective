@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://bffjpsqscev8w" path="res://art/cat_run.png" id="7_hk1ki"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ntk73"]
-size = Vector3(11, 1, 4)
+size = Vector3(11.5, 1, 4)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_we06s"]
 shading_mode = 0
@@ -18,7 +18,7 @@ albedo_color = Color(1, 0.76900005, 0.58000004, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_we06s"]
 material = SubResource("StandardMaterial3D_we06s")
-size = Vector3(11, 1, 4)
+size = Vector3(11.5, 1, 4)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p3pmg"]
 shading_mode = 0
@@ -54,15 +54,16 @@ size = Vector3(7, 3, 1)
 size = Vector3(50, 1, 50)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wybcj"]
+size = Vector3(0.5, 0.5, 0.5)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6jgbl"]
 shading_mode = 0
 vertex_color_use_as_albedo = true
 vertex_color_is_srgb = true
-albedo_color = Color(1, 1, 0, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_mmdti"]
 material = SubResource("StandardMaterial3D_6jgbl")
+size = Vector3(0.5, 0.5, 0.5)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_u4dht"]
 animations = [{
@@ -130,11 +131,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
 shape = SubResource("BoxShape3D_ntk73")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Geometry/Floors/Floor" unique_id=720915380]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.5, 0, -6.5)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.5, 0, -6.25)
 shape = SubResource("BoxShape3D_ntk73")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Floors/Floor" unique_id=216147487]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1.5)
 mesh = SubResource("BoxMesh_we06s")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="Geometry/Floors/Floor" unique_id=1667065834]
@@ -142,11 +143,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 1)
 shape = SubResource("BoxShape3D_ntk73")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="Geometry/Floors/Floor" unique_id=1164142897]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 1.5)
 mesh = SubResource("BoxMesh_we06s")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Geometry/Floors/Floor" unique_id=1126500171]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.5, 0, -6.5)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.5, 0, -6.25)
 mesh = SubResource("BoxMesh_we06s")
 
 [node name="Walls" type="Node3D" parent="Geometry" unique_id=995959704]
@@ -157,7 +158,7 @@ collision_layer = 0
 collision_mask = 0
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Walls/StaticBody3D" unique_id=1579033165]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, 0.099999905)
 mesh = SubResource("BoxMesh_l8don")
 
 [node name="StaticBody3D2" type="StaticBody3D" parent="Geometry/Walls" unique_id=1196333031]

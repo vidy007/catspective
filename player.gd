@@ -13,6 +13,7 @@ var charge_active
 var momentum_speed
 var decay := 4
 var last_vspeed
+var blocked := false
 
 func _ready() -> void:
 	controller2d = get_node("Controller2D")
@@ -22,41 +23,43 @@ func _ready() -> void:
 	sprite.play("idle")
 	charge_active = true
 	momentum_speed = active_controller.speed
-
+	
 func _physics_process(delta: float) -> void:
-	active_controller.steer(delta)
-	if Input.is_action_just_pressed("jump") and is_on_floor():
-		velocity.y = jump_velocity
-	if not is_on_floor():
-		if Input.is_action_just_pressed("jump") and charge_active:
+	if blocked: pass
+	else:
+		active_controller.steer(delta)
+		if Input.is_action_just_pressed("jump") and is_on_floor():
 			velocity.y = jump_velocity
-			charge_active = false
-		velocity += get_gravity() * delta * 1.5
-		velocity.y = maxf(velocity.y, -max_fall_speed)
-	if is_on_floor() and last_vspeed >= max_fall_speed*0.75:
-		if Vector2(velocity.x, velocity.z).length() == active_controller.speed:
-			momentum_speed += 5
-		elif Vector2(velocity.x, velocity.z).length() >= active_controller.speed*1.3:
-			momentum_speed += 3
-		#print("bonus!")
-		#print(momentum_speed)
-	if is_on_floor() and Vector2(velocity.x, velocity.z).length() != 0:
-		if momentum_speed > active_controller.speed:
-			momentum_speed = move_toward(momentum_speed, active_controller.speed, decay * delta)
-		sprite.play("run")
-		charge_active = true
-	elif is_on_floor() and Vector2(velocity.x, velocity.z).length() == 0:
-		momentum_speed = active_controller.speed
-		sprite.play("idle")
-		charge_active = true
-	if is_on_wall(): momentum_speed = active_controller.speed
-	last_vspeed = Vector2(velocity.y, 0).length()
-	move_and_slide()
-	if not is_on_floor():
-		if velocity.y > 0.0:
-			sprite.play("jump")
-		else:
-			sprite.play("fall")
+		if not is_on_floor():
+			if Input.is_action_just_pressed("jump") and charge_active:
+				velocity.y = jump_velocity
+				charge_active = false
+			velocity += get_gravity() * delta * 1.5
+			velocity.y = maxf(velocity.y, -max_fall_speed)
+		if is_on_floor() and last_vspeed >= max_fall_speed*0.75:
+			if Vector2(velocity.x, velocity.z).length() == active_controller.speed:
+				momentum_speed += 5
+			elif Vector2(velocity.x, velocity.z).length() >= active_controller.speed*1.3:
+				momentum_speed += 3
+			#print("bonus!")
+			#print(momentum_speed)
+		if is_on_floor() and Vector2(velocity.x, velocity.z).length() != 0:
+			if momentum_speed > active_controller.speed:
+				momentum_speed = move_toward(momentum_speed, active_controller.speed, decay * delta)
+			sprite.play("run")
+			charge_active = true
+		elif is_on_floor() and Vector2(velocity.x, velocity.z).length() == 0:
+			momentum_speed = active_controller.speed
+			sprite.play("idle")
+			charge_active = true
+		if is_on_wall(): momentum_speed = active_controller.speed
+		last_vspeed = Vector2(velocity.y, 0).length()
+		move_and_slide()
+		if not is_on_floor():
+			if velocity.y > 0.0:
+				sprite.play("jump")
+			else:
+				sprite.play("fall")
 func update_facing(input_x: float, input_z: float) -> void:
 	if input_x < 0.0 or input_z > 0.0:
 		facing_point.position.x = -1.0
@@ -71,6 +74,19 @@ func activate_3d():
 func activate_2d():
 	active_controller = controller2d
 	
+func _on_block_player() -> void:
+	blocked = true
+func _on_unblock_player() -> void:
+	blocked = false
+	
 func respawn() -> void:
 	global_position = spawn_point
 	velocity = Vector3.ZERO 
+
+
+func _on_main_block_player() -> void:
+	blocked = true
+
+
+func _on_main_unblock_player() -> void:
+	blocked = false

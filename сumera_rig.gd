@@ -12,10 +12,12 @@ var follow_ground = 7
 var follow_air = 5
 var speed
 var is_next_level = false
+@export var camera: Camera3D
+
 func _ready() -> void:
 	yawn = $CameraYawn
 	pitch = $CameraYawn/CamepaPitch
-
+	process_physics_priority = 50
 signal done
 
 #func transit_next_level(delta: float) -> void:
@@ -55,6 +57,7 @@ func enter_3d():
 	tween.set_parallel(true)
 	tween.tween_property($CameraYawn, "rotation:y", deg_to_rad(-26.565), transition_time)
 	tween.tween_property($CameraYawn/CamepaPitch, "rotation:x", deg_to_rad(-30), transition_time)
+	camera.position.z = 10.5
 	await tween.finished
 	
 func enter_2d():
@@ -65,6 +68,7 @@ func enter_2d():
 	tween.set_parallel(true)
 	tween.tween_property($CameraYawn, "rotation:y", 0, transition_time)
 	tween.tween_property($CameraYawn/CamepaPitch, "rotation:x", 0, transition_time-0.1)
+	camera.position.z = 7
 	await tween.finished
 
 

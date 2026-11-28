@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://c3xca62ue31ny"]
 
+[ext_resource type="Material" uid="uid://cfo3pmdq5qkdx" path="res://art/flat_platform_purple.tres" id="1_w7d8k"]
+
 [sub_resource type="QuadMesh" id="QuadMesh_e8h5k"]
+material = ExtResource("1_w7d8k")
 size = Vector2(1, 0.5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_we06s"]

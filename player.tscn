@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d30aw3q120if" path="res://player.gd" id="1_onrkg"]
 [ext_resource type="Texture2D" uid="uid://cjxjisw3ca1wj" path="res://art/cat_fall.png" id="2_1jxqw"]
+[ext_resource type="Script" uid="uid://c3rwnq27o38km" path="res://pixel_snap.gd" id="2_dw050"]
 [ext_resource type="Script" uid="uid://b5uus8pkfrcs0" path="res://controller_3d.gd" id="2_i3pqv"]
 [ext_resource type="Texture2D" uid="uid://daxracuht8f58" path="res://art/cat_idle2.png" id="3_dw050"]
 [ext_resource type="Script" uid="uid://webt5i3rc7f1" path="res://controller_2d.gd" id="3_i3pqv"]
@@ -9,8 +10,8 @@
 [ext_resource type="Texture2D" uid="uid://bffjpsqscev8w" path="res://art/cat_run.png" id="5_n7ghd"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_e8h5k"]
-radius = 0.26123047
-height = 0.8189697
+radius = 0.2241211
+height = 0.79483795
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_we06s"]
 
@@ -51,11 +52,11 @@ animations = [{
 
 [node name="Player" type="CharacterBody3D" unique_id=1578491472 node_paths=PackedStringArray("sprite", "facing_point") groups=["player"]]
 script = ExtResource("1_onrkg")
-sprite = NodePath("Beauty/AnimatedSprite3D")
+sprite = NodePath("Beauty/PixelSnap/AnimatedSprite3D")
 facing_point = NodePath("FacingPoint")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1398709223]
-transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, -0.015748441, 0.055847168, 0)
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, -0.022271574, 0.06911964, 0)
 shape = SubResource("CapsuleShape3D_e8h5k")
 
 [node name="Beauty" type="Node3D" parent="." unique_id=197829256]
@@ -64,21 +65,25 @@ shape = SubResource("CapsuleShape3D_e8h5k")
 visible = false
 mesh = SubResource("CapsuleMesh_we06s")
 
-[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="Beauty" unique_id=189815339]
-pixel_size = 0.05
+[node name="PixelSnap" type="Node3D" parent="Beauty" unique_id=1056521410]
+script = ExtResource("2_dw050")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="Beauty/PixelSnap" unique_id=189815339]
+transform = Transform3D(1.0559417, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+pixel_size = 0.049
 billboard = 1
 texture_filter = 0
 sprite_frames = SubResource("SpriteFrames_we06s")
-animation = &"idle"
+animation = &"jump"
 autoplay = "idle"
 
 [node name="FacingPoint" type="Marker3D" parent="." unique_id=1693574237]
 
 [node name="Controller3D" type="Node" parent="." unique_id=1814903537 node_paths=PackedStringArray("parent_sprites")]
 script = ExtResource("2_i3pqv")
-parent_sprites = NodePath("../Beauty/AnimatedSprite3D")
+parent_sprites = NodePath("../Beauty/PixelSnap/AnimatedSprite3D")
 
 [node name="Controller2D" type="Node" parent="." unique_id=543100014 node_paths=PackedStringArray("player", "parent_sprites")]
 script = ExtResource("3_i3pqv")
 player = NodePath("..")
-parent_sprites = NodePath("../Beauty/AnimatedSprite3D")
+parent_sprites = NodePath("../Beauty/PixelSnap/AnimatedSprite3D")

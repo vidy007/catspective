@@ -5,6 +5,8 @@ var finish
 var index
 
 signal next_level
+signal block_player
+signal unblock_player
 
 func _ready() -> void:
 	var level_container: Node3D = $Level
@@ -35,9 +37,7 @@ func load_level(index: int) -> void:
 	finish = current_level.get_node("Finish")
 	finish.finished.connect(_on_finished)
 	$ModeManager.flat_platform_collision = get_tree().get_nodes_in_group("flat_platform")
-
 	_place_player_at_spawn()
-
 
 func _place_player_at_spawn() -> void:
 	var spawn := current_level.get_node_or_null("Markers/SpawnPoint") as Marker3D
@@ -53,8 +53,10 @@ func _process(_delta: float) -> void:
 		_on_restart()
 
 func _on_finished() -> void:
-	$HUD/Finish.show()
+	#$HUD/Finish.show()
 	transit()
+	$Player.global_position = finish.global_position
+	block_player.emit()
 	
 func _on_restart() -> void:
 	$HUD/Finish.hide()
@@ -71,12 +73,13 @@ func _on_button_pressed() -> void:
 
 func transit() -> void:
 	next_level.emit()
-	if index < 3:
+	if index < 4:
 		index += 1
 		await get_tree().create_timer(2.2).timeout
 		$ModeManager.is_transitioning = true
 		$ModeManager.twod_reset()
 		load_level(index)
+		unblock_player.emit()
 
 #func _on_сumera_rig_done() -> void:
 	
