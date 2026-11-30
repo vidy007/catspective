@@ -1,0 +1,320 @@
+[gd_scene format=3 uid="uid://ci65dfny2i6d8"]
+
+[ext_resource type="Script" uid="uid://dh2m5u61xs7i1" path="res://outro.gd" id="1_qgh7k"]
+[ext_resource type="Texture2D" uid="uid://ey1f4dpdhfmg" path="res://art/outro/1 - outroscene.png" id="2_qgh7k"]
+[ext_resource type="Texture2D" uid="uid://dhe1h22jexjtu" path="res://art/outro/2 - outroscene.png" id="3_n3tx6"]
+[ext_resource type="Texture2D" uid="uid://bw1d17dxojmc6" path="res://art/outro/3 - outroscene.png" id="4_0rj8v"]
+[ext_resource type="Texture2D" uid="uid://fpudwmdgu37o" path="res://art/outro/4 - outroscene.png" id="5_ao2wu"]
+[ext_resource type="Texture2D" uid="uid://ddhj04lkh4qod" path="res://art/outro/5 - outroscene.png" id="6_7fhmy"]
+[ext_resource type="Texture2D" uid="uid://cohiwex8rrr0p" path="res://art/outro/6 - outroscene.png" id="7_1hmpf"]
+[ext_resource type="Texture2D" uid="uid://3txi1x2ru7vi" path="res://art/outro/7 - outroscene.png" id="8_013bx"]
+[ext_resource type="Texture2D" uid="uid://dn8cix8wecqvw" path="res://art/outro/8 - outroscene.png" id="9_3ho8e"]
+[ext_resource type="Texture2D" uid="uid://b1mfmdmuhom63" path="res://art/outro/9 - outroscene.png" id="10_n12lk"]
+[ext_resource type="Texture2D" uid="uid://dc6387nd81uwx" path="res://art/outro/10 - outroscene.png" id="11_efoa4"]
+[ext_resource type="Texture2D" uid="uid://cbv3dpgm67kbb" path="res://art/outro/11 - outroscene.png" id="12_aq4r1"]
+[ext_resource type="Texture2D" uid="uid://dv5rx6w8g44vw" path="res://art/outro/12 - outroscene.png" id="13_02tto"]
+[ext_resource type="Texture2D" uid="uid://dungr08weuptx" path="res://art/outro/13 - outroscene.png" id="14_d6xst"]
+[ext_resource type="Texture2D" uid="uid://bo3r4neqckprq" path="res://art/outro/14 - outroscene.png" id="15_v3w7w"]
+[ext_resource type="Texture2D" uid="uid://bawdrpqqc58n1" path="res://art/outro/15 - outroscene.png" id="16_cqcs0"]
+[ext_resource type="Texture2D" uid="uid://gcdogkqotvhx" path="res://art/outro/16 - outroscene.png" id="17_qkr3f"]
+[ext_resource type="Texture2D" uid="uid://xos4c1jod884" path="res://art/outro/17 - outroscene.png" id="18_i7nml"]
+[ext_resource type="Texture2D" uid="uid://cx7s00ipq106s" path="res://art/outro/18 - outroscene.png" id="19_6qj3j"]
+[ext_resource type="Texture2D" uid="uid://b8cakgsruvhl8" path="res://art/outro/19 - outroscene.png" id="20_c44a0"]
+[ext_resource type="Texture2D" uid="uid://1o4510lj0i3a" path="res://art/outro/20 - outroscene.png" id="21_kgmqg"]
+[ext_resource type="Texture2D" uid="uid://bbn6up1e16u7r" path="res://art/outro/21 - outroscene.png" id="22_fokvs"]
+[ext_resource type="Texture2D" uid="uid://bcnme3bpx413t" path="res://art/outro/22 - outroscene.png" id="23_xs5xn"]
+[ext_resource type="Texture2D" uid="uid://c1bnqxhjuafwu" path="res://art/outro/23 - outroscene.png" id="24_71a40"]
+[ext_resource type="Texture2D" uid="uid://xlp3hwgug07b" path="res://art/outro/24 - outroscene.png" id="25_t6q65"]
+[ext_resource type="Texture2D" uid="uid://ckcrjjfxuqauh" path="res://art/outro/25 - outroscene.png" id="26_ro53i"]
+[ext_resource type="Texture2D" uid="uid://cvfj3moccgdn1" path="res://art/outro/26 - outroscene.png" id="27_nvbfh"]
+[ext_resource type="Texture2D" uid="uid://c154bdsr7amin" path="res://art/outro/27 - outroscene.png" id="28_ryt1d"]
+[ext_resource type="Texture2D" uid="uid://10ixqsk1vy77" path="res://art/outro/28 - outroscene.png" id="29_y56ia"]
+[ext_resource type="Texture2D" uid="uid://ci52sqi0terhy" path="res://art/outro/29 - outroscene.png" id="30_e8tuq"]
+[ext_resource type="Texture2D" uid="uid://ddb021soonscp" path="res://art/outro/30 - outroscene.png" id="31_6v8fw"]
+[ext_resource type="Texture2D" uid="uid://dxtoo52d4taor" path="res://art/outro/31 - outroscene.png" id="32_c1b56"]
+[ext_resource type="Texture2D" uid="uid://l6bnd4cs3yey" path="res://art/outro/32 - outroscene.png" id="33_e0ahs"]
+[ext_resource type="Texture2D" uid="uid://7gyx7xon060i" path="res://art/outro/33 - outroscene.png" id="34_uc2mn"]
+[ext_resource type="Texture2D" uid="uid://w5odwolifkwt" path="res://art/outro/34 - outroscene.png" id="35_al0r6"]
+[ext_resource type="Texture2D" uid="uid://c0rvfd6bm0pwi" path="res://art/outro/35 - outroscene.png" id="36_jsc0h"]
+[ext_resource type="Texture2D" uid="uid://cd4yrb2wccifj" path="res://art/outro/36 - outroscene.png" id="37_ogkb2"]
+[ext_resource type="Texture2D" uid="uid://cefw546ygpeb1" path="res://art/outro/37 - outroscene.png" id="38_d6itv"]
+[ext_resource type="Texture2D" uid="uid://wmypceokr1ot" path="res://art/outro/38 - outroscene.png" id="39_imoux"]
+[ext_resource type="Texture2D" uid="uid://c61vvclqfx67j" path="res://art/outro/39 - outroscene.png" id="40_i6b72"]
+[ext_resource type="Texture2D" uid="uid://x8wtjkvprq7i" path="res://art/outro/40 - outroscene.png" id="41_8vdfe"]
+[ext_resource type="Texture2D" uid="uid://hcj8kiby76jx" path="res://art/outro/41 - outroscene.png" id="42_n6xt0"]
+[ext_resource type="Texture2D" uid="uid://ddo3nhw3dkp2l" path="res://art/outro/42 - outroscene.png" id="43_0ovyw"]
+[ext_resource type="Texture2D" uid="uid://ca2c62f6j0s8v" path="res://art/outro/43 - outroscene.png" id="44_pvwlx"]
+[ext_resource type="Texture2D" uid="uid://bi7oqxpjebrq2" path="res://art/outro/44 - outroscene.png" id="45_0rcem"]
+[ext_resource type="Texture2D" uid="uid://dg44b4d1a6s52" path="res://art/outro/45 - outroscene.png" id="46_p4y0t"]
+[ext_resource type="Texture2D" uid="uid://cjh7cct8f4k5" path="res://art/outro/46 - outroscene.png" id="47_tmi22"]
+[ext_resource type="Texture2D" uid="uid://drlig40y2mspq" path="res://art/outro/47 - outroscene.png" id="48_c6eey"]
+[ext_resource type="Texture2D" uid="uid://q0lj7ochmk15" path="res://art/outro/48 - outroscene.png" id="49_6q46i"]
+[ext_resource type="Texture2D" uid="uid://8y33kg4mk7dj" path="res://art/outro/49 - outroscene.png" id="50_jejv7"]
+[ext_resource type="Texture2D" uid="uid://dtljwvql76a5" path="res://art/outro/50 - outroscene.png" id="51_0udka"]
+[ext_resource type="Texture2D" uid="uid://6njbttcmvwh3" path="res://art/outro/51 - outroscene.png" id="52_avq7p"]
+[ext_resource type="Texture2D" uid="uid://dsiksjkxfg0h6" path="res://art/outro/52 - outroscene.png" id="53_gxysa"]
+[ext_resource type="Texture2D" uid="uid://klmqlricp20w" path="res://art/outro/53 - outroscene.png" id="54_hjhio"]
+[ext_resource type="Texture2D" uid="uid://bb61ty5kj2rde" path="res://art/outro/54 - outroscene.png" id="55_jtrsc"]
+[ext_resource type="Texture2D" uid="uid://bx7fjxmevxfuf" path="res://art/outro/55 - outroscene.png" id="56_hp7vd"]
+[ext_resource type="Texture2D" uid="uid://cpsv80jsi0j6x" path="res://art/outro/56 - outroscene.png" id="57_206gl"]
+[ext_resource type="Texture2D" uid="uid://dtqstyiwiu5yf" path="res://art/outro/57 - outroscene.png" id="58_wccdy"]
+[ext_resource type="Texture2D" uid="uid://pxcxrfbnp8te" path="res://art/outro/58 - outroscene.png" id="59_36dpg"]
+[ext_resource type="Texture2D" uid="uid://bdwibg8yrq1pv" path="res://art/outro/59 - outroscene.png" id="60_815pk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_we06s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qgh7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qgh7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qgh7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qgh7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qgh7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_n3tx6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0rj8v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ao2wu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7fhmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1hmpf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_013bx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3ho8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_aq4r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_aq4r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_aq4r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_aq4r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_aq4r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_aq4r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_n12lk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_efoa4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_02tto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_d6xst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_v3w7w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_cqcs0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_qkr3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_i7nml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_6qj3j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_c44a0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_kgmqg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_fokvs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_xs5xn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_71a40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_t6q65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_ro53i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_nvbfh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ryt1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_y56ia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_e8tuq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_6v8fw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_c1b56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_e0ahs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_uc2mn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_al0r6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_jsc0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_ogkb2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_d6itv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_imoux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_i6b72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_8vdfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_n6xt0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_0ovyw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_pvwlx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_0rcem")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_p4y0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_tmi22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_c6eey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_6q46i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_jejv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_0udka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_avq7p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_gxysa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_hjhio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_jtrsc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_hp7vd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_206gl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_wccdy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_36dpg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_815pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_815pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_815pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_815pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_815pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_815pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_815pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_815pk")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="Outro" type="Control" unique_id=88128131]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qgh7k")
+next_scene_path = "uid://cd18wtreqbnmq"
+
+[node name="BG" type="ColorRect" parent="." unique_id=2127538654]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1455131689]
+texture_filter = 1
+position = Vector2(640.00006, 360)
+scale = Vector2(19.999998, 19.999998)
+sprite_frames = SubResource("SpriteFrames_we06s")
+autoplay = "default"

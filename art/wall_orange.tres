@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dwhou63af4r3a"]
+
+[ext_resource type="Texture2D" uid="uid://cscbbxoi62tqa" path="res://art/tile11.png" id="1_vga5c"]
+
+[resource]
+shading_mode = 0
+albedo_texture = ExtResource("1_vga5c")
+uv1_triplanar = true
+texture_filter = 0

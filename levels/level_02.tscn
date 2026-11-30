@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dw7l764wdlmlu"]
 
 [ext_resource type="PackedScene" uid="uid://c3xca62ue31ny" path="res://flat_platform.tscn" id="1_j0sdw"]
+[ext_resource type="Material" uid="uid://vsa46345cxfl" path="res://art/floor_blue.tres" id="2_gia0r"]
 [ext_resource type="Script" uid="uid://dcbncw5iwkbm7" path="res://levels/killzone.gd" id="2_jy02f"]
-[ext_resource type="Material" uid="uid://dklfwrvyggfxp" path="res://art/floor_yellow.tres" id="2_mllcm"]
 [ext_resource type="Script" uid="uid://ced0g7uan1jgh" path="res://finish.gd" id="3_5dxk1"]
 [ext_resource type="Material" uid="uid://l8cd2ai4q4wo" path="res://art/platform_pink.tres" id="3_gia0r"]
 [ext_resource type="Material" uid="uid://dwhou63af4r3a" path="res://art/wall_orange.tres" id="3_mllcm"]
@@ -11,18 +11,18 @@
 size = Vector3(14, 6, 3)
 
 [sub_resource type="BoxMesh" id="BoxMesh_o65kg"]
-material = ExtResource("2_mllcm")
+material = ExtResource("2_gia0r")
 size = Vector3(14, 6, 3)
 
 [sub_resource type="BoxMesh" id="BoxMesh_qhbq2"]
-material = ExtResource("2_mllcm")
+material = ExtResource("2_gia0r")
 size = Vector3(6, 1, 3)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6jgbl"]
 size = Vector3(6, 1, 3)
 
 [sub_resource type="BoxMesh" id="BoxMesh_0il3u"]
-material = ExtResource("2_mllcm")
+material = ExtResource("2_gia0r")
 size = Vector3(11, 6, 3)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hboyc"]
@@ -68,8 +68,6 @@ size = Vector3(0.5, 0.5, 0.5)
 [node name="FlatPlatform" parent="Geometry/Floors/Floor" unique_id=13479238 instance=ExtResource("1_j0sdw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -4, -1.3999996)
 
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform/StaticBody3D" parent_id_path=PackedInt32Array(13479238, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/Floors/Floor" unique_id=1162888126]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.5, 0)
 shape = SubResource("BoxShape3D_0il3u")
@@ -105,12 +103,8 @@ shape = SubResource("BoxShape3D_h01c1")
 [node name="FlatPlatform2" parent="Geometry/Floors/Floor" unique_id=78939877 instance=ExtResource("1_j0sdw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -2.5, -1.4)
 
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform2/StaticBody3D" parent_id_path=PackedInt32Array(78939877, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
-
 [node name="FlatPlatform3" parent="Geometry/Floors/Floor" unique_id=1415658796 instance=ExtResource("1_j0sdw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -1, -1.4)
-
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform3/StaticBody3D" parent_id_path=PackedInt32Array(1415658796, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
 
 [node name="Walls" type="Node3D" parent="Geometry" unique_id=995959704]
 

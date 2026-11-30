@@ -1,51 +1,57 @@
 [gd_scene format=3 uid="uid://c81dxj56u7kpr"]
 
 [ext_resource type="PackedScene" uid="uid://c3xca62ue31ny" path="res://flat_platform.tscn" id="1_sj2j1"]
+[ext_resource type="Material" uid="uid://vsa46345cxfl" path="res://art/floor_blue.tres" id="2_hk1ki"]
 [ext_resource type="Script" uid="uid://ced0g7uan1jgh" path="res://finish.gd" id="2_q2qjg"]
 [ext_resource type="Script" uid="uid://dcbncw5iwkbm7" path="res://levels/killzone.gd" id="2_wybcj"]
-[ext_resource type="Texture2D" uid="uid://cjxjisw3ca1wj" path="res://art/cat_fall.png" id="4_iqu7t"]
+[ext_resource type="Material" uid="uid://3wurhb37hldq" path="res://art/wall_blue.tres" id="3_u4dht"]
 [ext_resource type="Script" uid="uid://bsqq3m0s5umma" path="res://levels/npc.gd" id="4_s6v32"]
-[ext_resource type="Texture2D" uid="uid://daxracuht8f58" path="res://art/cat_idle2.png" id="5_s6v32"]
 [ext_resource type="Texture2D" uid="uid://d3evkyxkmt6mp" path="res://art/cat_jump.png" id="6_q5upp"]
-[ext_resource type="Texture2D" uid="uid://bffjpsqscev8w" path="res://art/cat_run.png" id="7_hk1ki"]
+[ext_resource type="Texture2D" uid="uid://ci507t0yg1n28" path="res://art/2d_cat_idle.png" id="8_2xwfw"]
+[ext_resource type="Texture2D" uid="uid://dbi37yjbog834" path="res://art/3d_cat_idle_righttop.png" id="9_ae8hj"]
+[ext_resource type="Texture2D" uid="uid://baipftdo2ivr6" path="res://art/1 - cat_jump.png" id="10_cy64r"]
+[ext_resource type="Texture2D" uid="uid://eadyi7kos0n2" path="res://art/2 - cat_jump.png" id="11_bfmws"]
+[ext_resource type="Texture2D" uid="uid://bhurk1ba6lrga" path="res://art/3 - cat_jump.png" id="12_46swt"]
+[ext_resource type="Texture2D" uid="uid://dayfakg8cjkcl" path="res://art/4 - cat_jump.png" id="13_5s01l"]
+[ext_resource type="Texture2D" uid="uid://dyc7hd6e025o6" path="res://art/5 - cat_jump.png" id="14_75p64"]
+[ext_resource type="Texture2D" uid="uid://ckn27boneriec" path="res://art/1 - cat_2d_walk.png" id="15_7f3ag"]
+[ext_resource type="Texture2D" uid="uid://b60umex0w3e6k" path="res://art/2 - cat_2d_walk.png" id="16_xuvuv"]
+[ext_resource type="Texture2D" uid="uid://cong6wnebi81i" path="res://art/3 - cat_2d_walk.png" id="17_nshnr"]
+[ext_resource type="Texture2D" uid="uid://dhmhmh728eqch" path="res://art/4 - cat_2d_walk.png" id="18_3l534"]
+[ext_resource type="Texture2D" uid="uid://dx1q61ilj3tav" path="res://art/1 - cat_3d_leftbottom.png" id="19_sfuy6"]
+[ext_resource type="Texture2D" uid="uid://bd4ut3p2rt7li" path="res://art/2 - cat_3d_leftbottom.png" id="20_s06em"]
+[ext_resource type="Texture2D" uid="uid://cghp2ombrre7s" path="res://art/3 - cat_3d_leftbottom.png" id="21_c7qsg"]
+[ext_resource type="Texture2D" uid="uid://kgxux640p0m1" path="res://art/4 - cat_3d_leftbottom.png" id="22_54yr4"]
+[ext_resource type="Texture2D" uid="uid://bbj7xe2anpoi6" path="res://art/1 - cat_3d_righttop.png" id="23_r07k0"]
+[ext_resource type="Texture2D" uid="uid://do4w3udpwsd5o" path="res://art/2 - cat_3d_righttop.png" id="24_8um5b"]
+[ext_resource type="Texture2D" uid="uid://coj1tatcya2rt" path="res://art/3 - cat_3d_righttop.png" id="25_wrvxl"]
+[ext_resource type="Texture2D" uid="uid://t0qbvns30u2c" path="res://art/4 - cat_3d_righttop.png" id="26_bvvc6"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ntk73"]
 size = Vector3(11.5, 1, 4)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_we06s"]
-shading_mode = 0
-albedo_color = Color(1, 0.76900005, 0.58000004, 1)
-
 [sub_resource type="BoxMesh" id="BoxMesh_we06s"]
-material = SubResource("StandardMaterial3D_we06s")
+material = ExtResource("2_hk1ki")
 size = Vector3(11.5, 1, 4)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p3pmg"]
 shading_mode = 0
-albedo_color = Color(0.67058825, 0.3254902, 0, 1)
+albedo_color = Color(0.16078432, 0.13725491, 0.3019608, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_l8don"]
 material = SubResource("StandardMaterial3D_p3pmg")
-size = Vector3(5, 4, 1)
+size = Vector3(5, 4, 0.001)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_l8don"]
 size = Vector3(11, 3, 1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ntk73"]
-shading_mode = 0
-albedo_color = Color(1, 0.68333334, 0.5, 1)
-
 [sub_resource type="BoxMesh" id="BoxMesh_e8h5k"]
-material = SubResource("StandardMaterial3D_ntk73")
-size = Vector3(11, 4, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l8don"]
-shading_mode = 0
-albedo_color = Color(1, 0.68235296, 0.5019608, 1)
+material = ExtResource("3_u4dht")
+size = Vector3(11, 4, 0.001)
 
 [sub_resource type="BoxMesh" id="BoxMesh_ntk73"]
-material = SubResource("StandardMaterial3D_l8don")
-size = Vector3(7, 4, 1)
+material = ExtResource("3_u4dht")
+size = Vector3(7, 4, 0.001)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_p3pmg"]
 size = Vector3(7, 3, 1)
@@ -65,11 +71,11 @@ vertex_color_is_srgb = true
 material = SubResource("StandardMaterial3D_6jgbl")
 size = Vector3(0.5, 0.5, 0.5)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_u4dht"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_2gd2b"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("4_iqu7t")
+"texture": ExtResource("6_q5upp")
 }],
 "loop": 1,
 "name": &"fall",
@@ -77,7 +83,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("5_s6v32")
+"texture": ExtResource("8_2xwfw")
 }],
 "loop": 1,
 "name": &"idle",
@@ -85,19 +91,82 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("6_q5upp")
+"texture": ExtResource("9_ae8hj")
 }],
 "loop": 1,
-"name": &"jump",
+"name": &"idle_topright",
 "speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("7_hk1ki")
+"texture": ExtResource("10_cy64r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_bfmws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_46swt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5s01l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_75p64")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_7f3ag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xuvuv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_nshnr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3l534")
 }],
 "loop": 1,
 "name": &"run",
-"speed": 5.0
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_sfuy6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_s06em")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_c7qsg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_54yr4")
+}],
+"loop": 1,
+"name": &"run_bottomleft",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_r07k0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_8um5b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_wrvxl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_bvvc6")
+}],
+"loop": 1,
+"name": &"run_topright",
+"speed": 8.0
 }]
 
 [node name="Level00" type="Node3D" unique_id=1354386387]
@@ -112,19 +181,13 @@ animations = [{
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 1, 9.1)
 visible = false
 
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform/StaticBody3D" parent_id_path=PackedInt32Array(13479238, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
-
 [node name="FlatPlatform2" parent="Geometry/Floors/Floor" unique_id=2034982693 instance=ExtResource("1_sj2j1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 3, 9.047424)
 visible = false
 
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform2/StaticBody3D" parent_id_path=PackedInt32Array(2034982693, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
-
 [node name="FlatPlatform3" parent="Geometry/Floors/Floor" unique_id=1494584641 instance=ExtResource("1_sj2j1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 2, 9.1)
 visible = false
-
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform3/StaticBody3D" parent_id_path=PackedInt32Array(1494584641, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/Floors/Floor" unique_id=682573442]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
@@ -135,7 +198,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.5,
 shape = SubResource("BoxShape3D_ntk73")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Floors/Floor" unique_id=216147487]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.00050002337, 1.5)
 mesh = SubResource("BoxMesh_we06s")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="Geometry/Floors/Floor" unique_id=1667065834]
@@ -143,11 +206,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 1)
 shape = SubResource("BoxShape3D_ntk73")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="Geometry/Floors/Floor" unique_id=1164142897]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 1.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, -0.00049999356, 1.5)
 mesh = SubResource("BoxMesh_we06s")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Geometry/Floors/Floor" unique_id=1126500171]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.5, 0, -6.25)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.5, 0.023266554, -5.75)
 mesh = SubResource("BoxMesh_we06s")
 
 [node name="Walls" type="Node3D" parent="Geometry" unique_id=995959704]
@@ -158,7 +221,7 @@ collision_layer = 0
 collision_mask = 0
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Walls/StaticBody3D" unique_id=1579033165]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, 0.099999905)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, 0.60049987)
 mesh = SubResource("BoxMesh_l8don")
 
 [node name="StaticBody3D2" type="StaticBody3D" parent="Geometry/Walls" unique_id=1196333031]
@@ -169,11 +232,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 0)
 shape = SubResource("BoxShape3D_l8don")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Walls/StaticBody3D2" unique_id=84051252]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.5, 0.49950004)
 mesh = SubResource("BoxMesh_e8h5k")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Geometry/Walls/StaticBody3D2" unique_id=2050202535]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.5, 0.49950004)
 mesh = SubResource("BoxMesh_ntk73")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Geometry/Walls/StaticBody3D2" unique_id=675879388]
@@ -213,12 +276,13 @@ mesh = SubResource("BoxMesh_mmdti")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.510498, 0.88046265, 0)
 script = ExtResource("4_s6v32")
 
-[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="NPC" unique_id=1578070324]
-pixel_size = 0.05
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="NPC" unique_id=2014907307]
+transform = Transform3D(1.0559417, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+pixel_size = 0.0444444
 billboard = 1
 texture_filter = 0
-sprite_frames = SubResource("SpriteFrames_u4dht")
-animation = &"run"
+sprite_frames = SubResource("SpriteFrames_2gd2b")
+animation = &"idle"
 autoplay = "idle"
 
 [editable path="Geometry/Floors/Floor/FlatPlatform"]

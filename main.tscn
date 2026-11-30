@@ -3,21 +3,31 @@
 [ext_resource type="Script" uid="uid://ctmgvqw6x528n" path="res://main.gd" id="1_272bh"]
 [ext_resource type="PackedScene" uid="uid://uiu6q4me6nxq" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://1kkid3o405wx" path="res://сumera_rig.gd" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dqevjycl86s11" path="res://levels/level_03.tscn" id="2_4c57u"]
 [ext_resource type="PackedScene" uid="uid://c81dxj56u7kpr" path="res://levels/level_00.tscn" id="2_kek77"]
 [ext_resource type="PackedScene" uid="uid://cm1maclqntllk" path="res://levels/level_01.tscn" id="3_272bh"]
 [ext_resource type="Script" uid="uid://bawiggel10otq" path="res://mode_manager.gd" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dw7l764wdlmlu" path="res://levels/level_02.tscn" id="4_kek77"]
 [ext_resource type="Script" uid="uid://cuicuure3iakw" path="res://camera_3d.gd" id="6_5vw27"]
 [ext_resource type="PackedScene" uid="uid://dcb8io51q3574" path="res://hud.tscn" id="7_5vw27"]
+[ext_resource type="Script" uid="uid://dmb6ff5xk8ra3" path="res://transition_layer.gd" id="11_dg77c"]
+[ext_resource type="Shader" uid="uid://c4jg1mxhffbm2" path="res://main.gdshader" id="12_ycdy4"]
 
 [sub_resource type="Environment" id="Environment_we06s"]
 background_mode = 1
-background_color = Color(0.75, 0.34750003, 0.22500001, 1)
+background_color = Color(0.1623, 0.138, 0.3, 1)
 ambient_light_source = 1
 
-[node name="Main" type="Node" unique_id=1016840529]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_we06s"]
+shader = ExtResource("12_ycdy4")
+shader_parameter/progress = 0.0
+shader_parameter/center = Vector2(0.5, 0.5)
+
+[node name="Main" type="Node" unique_id=1016840529 node_paths=PackedStringArray("camera")]
 script = ExtResource("1_272bh")
-levels = Array[PackedScene]([ExtResource("2_kek77"), ExtResource("3_272bh"), ExtResource("4_kek77")])
+levels = Array[PackedScene]([ExtResource("2_kek77"), ExtResource("3_272bh"), ExtResource("4_kek77"), ExtResource("2_4c57u")])
+camera = NodePath("СumeraRig/CameraYawn/CamepaPitch/Camera3D")
+finish_scene_path = "uid://ci65dfny2i6d8"
 
 [node name="Player" parent="." unique_id=1578491472 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3587389, 0)
@@ -39,7 +49,7 @@ camera = NodePath("CameraYawn/CamepaPitch/Camera3D")
 [node name="CamepaPitch" type="Node3D" parent="СumeraRig/CameraYawn" unique_id=627050335]
 
 [node name="Camera3D" type="Camera3D" parent="СumeraRig/CameraYawn/CamepaPitch" unique_id=636044154]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.5)
 projection = 1
 size = 8.0
 near = 0.001
@@ -66,6 +76,20 @@ visible = false
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1774195913]
 environment = SubResource("Environment_we06s")
+
+[node name="TransitionLayer" type="CanvasLayer" parent="." unique_id=1598348744]
+layer = 100
+script = ExtResource("11_dg77c")
+
+[node name="ColorRect" type="ColorRect" parent="TransitionLayer" unique_id=909152946]
+material = SubResource("ShaderMaterial_we06s")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
 
 [connection signal="block_player" from="." to="Player" method="_on_main_block_player"]
 [connection signal="next_level" from="." to="СumeraRig" method="_on_main_next_level"]

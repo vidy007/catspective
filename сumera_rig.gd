@@ -68,7 +68,7 @@ func enter_2d():
 	tween.set_parallel(true)
 	tween.tween_property($CameraYawn, "rotation:y", 0, transition_time)
 	tween.tween_property($CameraYawn/CamepaPitch, "rotation:x", 0, transition_time-0.1)
-	camera.position.z = 7
+	camera.position.z = 4
 	await tween.finished
 
 

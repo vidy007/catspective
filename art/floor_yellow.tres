@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dklfwrvyggfxp"]
+
+[ext_resource type="Texture2D" uid="uid://dskmlly8qmfnb" path="res://art/tile1.png" id="1_w81ns"]
+
+[resource]
+shading_mode = 0
+albedo_texture = ExtResource("1_w81ns")
+uv1_triplanar = true
+texture_filter = 0

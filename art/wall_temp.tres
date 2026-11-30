@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cgrq714yoq6s4"]
+
+[resource]
+shading_mode = 0
+albedo_color = Color(1, 0.68333334, 0.5, 1)
+texture_filter = 0
+billboard_keep_scale = true

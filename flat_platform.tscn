@@ -18,6 +18,6 @@ mesh = SubResource("QuadMesh_e8h5k")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=140886644]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=928391884 groups=["collision_2d_only"]]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=928391884 groups=["collision_2d_only", "flat_platform"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
 shape = SubResource("BoxShape3D_we06s")

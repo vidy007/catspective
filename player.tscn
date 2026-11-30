@@ -1,17 +1,33 @@
 [gd_scene format=3 uid="uid://uiu6q4me6nxq"]
 
 [ext_resource type="Script" uid="uid://d30aw3q120if" path="res://player.gd" id="1_onrkg"]
-[ext_resource type="Texture2D" uid="uid://cjxjisw3ca1wj" path="res://art/cat_fall.png" id="2_1jxqw"]
 [ext_resource type="Script" uid="uid://c3rwnq27o38km" path="res://pixel_snap.gd" id="2_dw050"]
 [ext_resource type="Script" uid="uid://b5uus8pkfrcs0" path="res://controller_3d.gd" id="2_i3pqv"]
-[ext_resource type="Texture2D" uid="uid://daxracuht8f58" path="res://art/cat_idle2.png" id="3_dw050"]
 [ext_resource type="Script" uid="uid://webt5i3rc7f1" path="res://controller_2d.gd" id="3_i3pqv"]
 [ext_resource type="Texture2D" uid="uid://d3evkyxkmt6mp" path="res://art/cat_jump.png" id="4_b26j0"]
-[ext_resource type="Texture2D" uid="uid://bffjpsqscev8w" path="res://art/cat_run.png" id="5_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://ci507t0yg1n28" path="res://art/2d_cat_idle.png" id="4_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://ckn27boneriec" path="res://art/1 - cat_2d_walk.png" id="5_nvl01"]
+[ext_resource type="Texture2D" uid="uid://dbi37yjbog834" path="res://art/3d_cat_idle_righttop.png" id="5_pbfsw"]
+[ext_resource type="Texture2D" uid="uid://baipftdo2ivr6" path="res://art/1 - cat_jump.png" id="6_dx0e4"]
+[ext_resource type="Texture2D" uid="uid://b60umex0w3e6k" path="res://art/2 - cat_2d_walk.png" id="6_ivps1"]
+[ext_resource type="Texture2D" uid="uid://eadyi7kos0n2" path="res://art/2 - cat_jump.png" id="7_jm5j8"]
+[ext_resource type="Texture2D" uid="uid://cong6wnebi81i" path="res://art/3 - cat_2d_walk.png" id="7_urp6f"]
+[ext_resource type="Texture2D" uid="uid://bhurk1ba6lrga" path="res://art/3 - cat_jump.png" id="8_7hik5"]
+[ext_resource type="Texture2D" uid="uid://dhmhmh728eqch" path="res://art/4 - cat_2d_walk.png" id="8_bwjto"]
+[ext_resource type="Texture2D" uid="uid://dayfakg8cjkcl" path="res://art/4 - cat_jump.png" id="9_qtqh7"]
+[ext_resource type="Texture2D" uid="uid://dyc7hd6e025o6" path="res://art/5 - cat_jump.png" id="10_2wuci"]
+[ext_resource type="Texture2D" uid="uid://dx1q61ilj3tav" path="res://art/1 - cat_3d_leftbottom.png" id="10_5tmop"]
+[ext_resource type="Texture2D" uid="uid://bd4ut3p2rt7li" path="res://art/2 - cat_3d_leftbottom.png" id="11_7ahtn"]
+[ext_resource type="Texture2D" uid="uid://cghp2ombrre7s" path="res://art/3 - cat_3d_leftbottom.png" id="12_7lmhl"]
+[ext_resource type="Texture2D" uid="uid://kgxux640p0m1" path="res://art/4 - cat_3d_leftbottom.png" id="13_dx0e4"]
+[ext_resource type="Texture2D" uid="uid://bbj7xe2anpoi6" path="res://art/1 - cat_3d_righttop.png" id="14_jm5j8"]
+[ext_resource type="Texture2D" uid="uid://do4w3udpwsd5o" path="res://art/2 - cat_3d_righttop.png" id="15_7hik5"]
+[ext_resource type="Texture2D" uid="uid://coj1tatcya2rt" path="res://art/3 - cat_3d_righttop.png" id="16_qtqh7"]
+[ext_resource type="Texture2D" uid="uid://t0qbvns30u2c" path="res://art/4 - cat_3d_righttop.png" id="17_2wuci"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_e8h5k"]
-radius = 0.2241211
-height = 0.79483795
+radius = 0.25390625
+height = 0.73923683
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_we06s"]
 
@@ -19,7 +35,7 @@ height = 0.79483795
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_1jxqw")
+"texture": ExtResource("4_b26j0")
 }],
 "loop": 1,
 "name": &"fall",
@@ -27,7 +43,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_dw050")
+"texture": ExtResource("4_n7ghd")
 }],
 "loop": 1,
 "name": &"idle",
@@ -35,19 +51,82 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("4_b26j0")
+"texture": ExtResource("5_pbfsw")
 }],
 "loop": 1,
-"name": &"jump",
+"name": &"idle_topright",
 "speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("5_n7ghd")
+"texture": ExtResource("6_dx0e4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jm5j8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7hik5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qtqh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2wuci")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_nvl01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ivps1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_urp6f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_bwjto")
 }],
 "loop": 1,
 "name": &"run",
-"speed": 5.0
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_5tmop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7ahtn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_7lmhl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_dx0e4")
+}],
+"loop": 1,
+"name": &"run_bottomleft",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_jm5j8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7hik5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_qtqh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_2wuci")
+}],
+"loop": 1,
+"name": &"run_topright",
+"speed": 8.0
 }]
 
 [node name="Player" type="CharacterBody3D" unique_id=1578491472 node_paths=PackedStringArray("sprite", "facing_point") groups=["player"]]
@@ -56,7 +135,7 @@ sprite = NodePath("Beauty/PixelSnap/AnimatedSprite3D")
 facing_point = NodePath("FacingPoint")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1398709223]
-transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, -0.022271574, 0.06911964, 0)
+transform = Transform3D(-4.8082526e-08, -1.1, 0, 1.1, -4.8082526e-08, 0, 0, 0, 1.1, 0.028765358, -0.0124979075, 0)
 shape = SubResource("CapsuleShape3D_e8h5k")
 
 [node name="Beauty" type="Node3D" parent="." unique_id=197829256]
@@ -70,12 +149,13 @@ script = ExtResource("2_dw050")
 
 [node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="Beauty/PixelSnap" unique_id=189815339]
 transform = Transform3D(1.0559417, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-pixel_size = 0.049
+pixel_size = 0.0444444
 billboard = 1
 texture_filter = 0
 sprite_frames = SubResource("SpriteFrames_we06s")
 animation = &"jump"
 autoplay = "idle"
+frame_progress = 0.679359
 
 [node name="FacingPoint" type="Marker3D" parent="." unique_id=1693574237]
 

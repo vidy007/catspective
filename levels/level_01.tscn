@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c3xca62ue31ny" path="res://flat_platform.tscn" id="1_j0sdw"]
 [ext_resource type="Script" uid="uid://dcbncw5iwkbm7" path="res://levels/killzone.gd" id="2_jy02f"]
-[ext_resource type="Material" uid="uid://dklfwrvyggfxp" path="res://art/floor_yellow.tres" id="2_mllcm"]
+[ext_resource type="Material" uid="uid://vsa46345cxfl" path="res://art/floor_blue.tres" id="2_mllcm"]
 [ext_resource type="Script" uid="uid://ced0g7uan1jgh" path="res://finish.gd" id="3_5dxk1"]
 [ext_resource type="Material" uid="uid://dwhou63af4r3a" path="res://art/wall_orange.tres" id="3_mllcm"]
 
@@ -11,7 +11,7 @@ size = Vector3(13, 1, 4)
 
 [sub_resource type="BoxMesh" id="BoxMesh_we06s"]
 material = ExtResource("2_mllcm")
-size = Vector3(13.1, 15, 4)
+size = Vector3(13.1, 15, 2)
 
 [sub_resource type="BoxMesh" id="BoxMesh_o65kg"]
 material = ExtResource("2_mllcm")
@@ -39,7 +39,7 @@ size = Vector3(1, 4, 15)
 
 [sub_resource type="BoxMesh" id="BoxMesh_p3pmg"]
 material = ExtResource("3_mllcm")
-size = Vector3(0.001, 3, 15)
+size = Vector3(0.001, 3, 13)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0il3u"]
 size = Vector3(12, 4, 1)
@@ -75,26 +75,20 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7000003, 0, 0)
 [node name="FlatPlatform" parent="Geometry/Floors/Floor" unique_id=13479238 instance=ExtResource("1_j0sdw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1.5, -11.9)
 
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform/StaticBody3D" parent_id_path=PackedInt32Array(13479238, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
-
 [node name="FlatPlatform2" parent="Geometry/Floors/Floor" unique_id=2034982693 instance=ExtResource("1_j0sdw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 3, 9.047424)
 visible = false
 
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform2/StaticBody3D" parent_id_path=PackedInt32Array(2034982693, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
-
 [node name="FlatPlatform3" parent="Geometry/Floors/Floor" unique_id=1494584641 instance=ExtResource("1_j0sdw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 2, 9.1)
 visible = false
-
-[node name="CollisionShape3D" parent="Geometry/Floors/Floor/FlatPlatform3/StaticBody3D" parent_id_path=PackedInt32Array(1494584641, 140886644) index="0" unique_id=928391884 groups=["flat_platform"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/Floors/Floor" unique_id=682573442]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 1)
 shape = SubResource("BoxShape3D_ntk73")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Floors/Floor" unique_id=216147487]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.05, -7, 1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.05, -7, 0)
 mesh = SubResource("BoxMesh_we06s")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Geometry/Floors/Floor" unique_id=1748468709]
@@ -135,7 +129,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.5, -4.5)
 shape = SubResource("BoxShape3D_e8h5k")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Walls/StaticBody3D" unique_id=1029779865]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4995003, 1, -4.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4995003, 1, -5.5)
 mesh = SubResource("BoxMesh_p3pmg")
 
 [node name="StaticBody3D3" type="StaticBody3D" parent="Geometry/Walls" unique_id=315332555]
@@ -154,7 +148,7 @@ mesh = SubResource("BoxMesh_qhbq2")
 [node name="Markers" type="Node3D" parent="." unique_id=1805991683]
 
 [node name="SpawnPoint" type="Marker3D" parent="Markers" unique_id=3928503]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="Hazards" type="Node3D" parent="." unique_id=1459922072]
 

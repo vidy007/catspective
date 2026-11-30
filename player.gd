@@ -46,7 +46,12 @@ func _physics_process(delta: float) -> void:
 		if is_on_floor() and Vector2(velocity.x, velocity.z).length() != 0:
 			if momentum_speed > active_controller.speed:
 				momentum_speed = move_toward(momentum_speed, active_controller.speed, decay * delta)
-			sprite.play("run")
+			if velocity.x == 0 and velocity.z != 0 and facing_point.position.x == -1.0:
+				sprite.play("run_topright")
+			elif velocity.x == 0 and velocity.z != 0 and facing_point.position.x == 1.0:
+				sprite.flip_h = true
+				sprite.play("run_bottomleft")
+			else: sprite.play("run")
 			charge_active = true
 		elif is_on_floor() and Vector2(velocity.x, velocity.z).length() == 0:
 			momentum_speed = active_controller.speed
@@ -56,17 +61,22 @@ func _physics_process(delta: float) -> void:
 		last_vspeed = Vector2(velocity.y, 0).length()
 		move_and_slide()
 		if not is_on_floor():
-			if velocity.y > 0.0:
-				sprite.play("jump")
-			else:
-				sprite.play("fall")
+			#if velocity.y > 0.0:
+			if facing_point.position.x == 1.0: 
+				sprite.flip_h = true
+			else: sprite.flip_h = false
+			sprite.play("jump")
+			#else:
+				#sprite.play("fall")
 func update_facing(input_x: float, input_z: float) -> void:
-	if input_x < 0.0 or input_z > 0.0:
+	if input_x < 0.0 or input_z < 0.0:
 		facing_point.position.x = -1.0
-	elif input_x > 0.0 or input_z < 0.0:
+	if input_x > 0.0 or input_z > 0.0:
 		facing_point.position.x = 1.0
-	if input_x > 0 and input_z > 0:
+	if input_x > 0 and input_z < 0:
 		facing_point.position.x = 1.0
+	if input_x < 0 and input_z > 0:
+		facing_point.position.x = -1.0
 	sprite.flip_h = facing_point.position.x < 0.0
 	
 func activate_3d():

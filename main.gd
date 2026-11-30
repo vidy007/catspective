@@ -1,16 +1,25 @@
 extends Node
 
 @export var levels: Array[PackedScene] = []
+@export var camera: Camera3D
+@export_file("*.tscn") var finish_scene_path: String = "res://finish.tscn"
 var finish
 var index
+var transition_layer: CanvasLayer
 
 signal next_level
 signal block_player
 signal unblock_player
 
+func _get_uv() -> Vector2:
+	var target: Vector3 = $Player.global_position + Vector3(0.0, 0.5, 0.0)
+	var vp_size: Vector2 = camera.get_viewport().get_visible_rect().size
+	return (camera.unproject_position(target) / vp_size).clamp(Vector2.ZERO, Vector2.ONE)
+
 func _ready() -> void:
 	var level_container: Node3D = $Level
 	var player: CharacterBody3D = $Player
+	transition_layer = $TransitionLayer
 	if levels.is_empty():
 		push_warning("no levels?")
 		return
@@ -53,10 +62,9 @@ func _process(_delta: float) -> void:
 		_on_restart()
 
 func _on_finished() -> void:
-	#$HUD/Finish.show()
-	transit()
-	$Player.global_position = finish.global_position
 	block_player.emit()
+	$Player.global_position = finish.global_position
+	transit()
 	
 func _on_restart() -> void:
 	$HUD/Finish.hide()
@@ -73,13 +81,18 @@ func _on_button_pressed() -> void:
 
 func transit() -> void:
 	next_level.emit()
-	if index < 4:
+	if index < 3:
 		index += 1
-		await get_tree().create_timer(2.2).timeout
+		await get_tree().create_timer(1.5).timeout
+		await transition_layer.close(Vector2(0.5,0.5))
 		$ModeManager.is_transitioning = true
 		$ModeManager.twod_reset()
+		await get_tree().create_timer(1.0).timeout
+		transition_layer.open(Vector2(0.5,0.5))
 		load_level(index)
 		unblock_player.emit()
-
-#func _on_сumera_rig_done() -> void:
+	else:
+		finish_game()
 	
+func finish_game():
+	get_tree().call_deferred("change_scene_to_file", finish_scene_path)
