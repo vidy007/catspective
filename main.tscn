@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://dcb8io51q3574" path="res://hud.tscn" id="7_5vw27"]
 [ext_resource type="Script" uid="uid://dmb6ff5xk8ra3" path="res://transition_layer.gd" id="11_dg77c"]
 [ext_resource type="Shader" uid="uid://c4jg1mxhffbm2" path="res://main.gdshader" id="12_ycdy4"]
+[ext_resource type="AudioStream" uid="uid://dy07agsr4b4ni" path="res://art/music/tiny-puzzle-bgm-vol1/ogg/06_rain_window.ogg" id="13_ycdy4"]
 
 [sub_resource type="Environment" id="Environment_we06s"]
 background_mode = 1
@@ -29,8 +30,9 @@ levels = Array[PackedScene]([ExtResource("2_kek77"), ExtResource("3_272bh"), Ext
 camera = NodePath("СumeraRig/CameraYawn/CamepaPitch/Camera3D")
 finish_scene_path = "uid://ci65dfny2i6d8"
 
-[node name="Player" parent="." unique_id=1578491472 instance=ExtResource("1_ig7tw")]
+[node name="Player" parent="." unique_id=1578491472 node_paths=PackedStringArray("bgm") instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3587389, 0)
+bgm = NodePath("../AudioStreamPlayer")
 
 [node name="AnimatedSprite3D" parent="Player/Beauty/PixelSnap" parent_id_path=PackedInt32Array(1578491472, 1056521410) index="0" unique_id=189815339]
 cast_shadow = 0
@@ -90,6 +92,11 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=199980785]
+stream = ExtResource("13_ycdy4")
+autoplay = true
+parameters/looping = true
 
 [connection signal="block_player" from="." to="Player" method="_on_main_block_player"]
 [connection signal="next_level" from="." to="СumeraRig" method="_on_main_next_level"]

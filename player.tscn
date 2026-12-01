@@ -24,6 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://do4w3udpwsd5o" path="res://art/2 - cat_3d_righttop.png" id="15_7hik5"]
 [ext_resource type="Texture2D" uid="uid://coj1tatcya2rt" path="res://art/3 - cat_3d_righttop.png" id="16_qtqh7"]
 [ext_resource type="Texture2D" uid="uid://t0qbvns30u2c" path="res://art/4 - cat_3d_righttop.png" id="17_2wuci"]
+[ext_resource type="AudioStream" uid="uid://dq5r057ypkqi6" path="res://art/sfx/digital/Audio/phaseJump3.ogg" id="25_jm5j8"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_e8h5k"]
 radius = 0.25390625
@@ -167,3 +168,9 @@ parent_sprites = NodePath("../Beauty/PixelSnap/AnimatedSprite3D")
 script = ExtResource("3_i3pqv")
 player = NodePath("..")
 parent_sprites = NodePath("../Beauty/PixelSnap/AnimatedSprite3D")
+
+[node name="JumpSFX" type="AudioStreamPlayer" parent="." unique_id=1959671072]
+stream = ExtResource("25_jm5j8")
+volume_db = 3.966
+max_polyphony = 2
+bus = &"SFX"
